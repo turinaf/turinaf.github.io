@@ -8,6 +8,12 @@ export interface News {
 export const newsData: News[] = [
   // If you don't want to show news, just make the array empty.
   {
+    date: "September 2025",
+    title: "🎉 Started my PhD at Tsinghua University",
+    description:
+      "Started my PhD in Computer Science at Tsinghua University under the Siemens-Tsinghua collaboration, co-supervised by Prof. Thomas Fang Zheng (Tsinghua University) and Dr. Cheng Feng (Siemens Company).",
+  },
+  {
     date: "December 21, 2024",
     title: "🎉Paper accepted at ICASSP 2025 Conference",
     description: "Our research paper 'Sagalee: An Open Source Automatic Speech Recognition Dataset for Oromo Langauge' has been accepted for presentation at the IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP 2025)", 

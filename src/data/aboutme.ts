@@ -24,7 +24,7 @@ export const aboutMe: AboutMe = {
   institution: "Tsinghua University",
   // Note that links work in the description
   description:
-  "I recently started my PhD in Computer Science at <a href='https://www.tsinghua.edu.cn/en/'>Tsinghua University</a>. I am conducting research at the <a href='http://cslt.org'>Center for Speech and Language Technologies (CSLT)</a>, co-supervised by <a href='https://scholar.google.com/citations?user=H3MX_8IAAAAJ&hl=en'>Prof. Thomas Fang Zheng</a> (Tsinghua University) and <a href='https://scholar.google.com/citations?user=A0SOBBQAAAAJ&hl=en'>Cheng Feng</a> (Siemens Company). My current work focuses on Visual Speech Recognition, and my broader interests span speech and language technologies, including ASR, multimodal speech understanding, and NLP.",
+  "I recently started my PhD in Computer Science at <a href='https://www.tsinghua.edu.cn/en/'>Tsinghua University</a>. I am conducting research at the <a href='http://cslt.org'>Center for Speech and Language Technologies (CSLT)</a>, co-supervised by <a href='https://scholar.google.com/citations?user=H3MX_8IAAAAJ&hl=en'>Prof. Thomas Fang Zheng</a> (Tsinghua University) and <a href='https://scholar.google.com/citations?user=A0SOBBQAAAAJ&hl=en'>Dr. Cheng Feng</a> (Siemens Company). My current research focuses on lip reading (visual speech) verification, visual speaker authentication, and deepfake detection, and my broader interests span speech and language technologies, including ASR, multimodal speech understanding, and NLP.",
 
   email: "turiabu548@outlook.com",
   imageUrl: "/images/me2.jpg",

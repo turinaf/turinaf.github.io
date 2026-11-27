@@ -8,6 +8,14 @@ export interface Portfolio {
 }
 
 export const portfolioData: Portfolio[] = [
+  {
+    title: "HayuLabs",
+    description:
+      "* Turning research output into a product — AI tools for low-resource African languages, currently offering speech recognition, speech generation, and a writing assistant.",
+    technologies: ["Speech Recognition", "Speech Generation", "Writing Assistant", "Afaan Oromo", "Amharic"],
+    imageUrl: "/images/hayulabs.png",
+    projectUrl: "https://hayulabs.com/",
+  },
   // Example entry
   {
     title: "Mobile Application for Speech Data Collection",

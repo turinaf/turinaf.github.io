@@ -10,6 +10,14 @@ export interface Experience {
 
 export const experienceData: Experience[] = [
   {
+    date: "September 2026 - Present",
+    title: "PhD Intern",
+    company: "Siemens, Beijing",
+    companyUrl: "https://www.siemens.com/",
+    description:
+      "PhD internship at Siemens as part of the Siemens-Tsinghua collaboration, working on lip reading (visual speech) verification, visual speaker authentication, and deepfake detection.",
+  },
+  {
     date: "June 2026 - August 2026",
     title: "Intern AI Engineer",
     company: "Z.ai",
@@ -24,7 +32,7 @@ export const experienceData: Experience[] = [
     advisor: "Prof. Thomas Fang Zheng",
     companyUrl: "http://cslt.org/",
     description:
-      "Focus: Visual Speech Recognition, learning the relationship between lip movement and transcript.\n\n" +
+      "Focus: Lip reading (visual speech) verification, visual speaker authentication, and deepfake detection.\n\n" +
       "* Masters Work (December 2023 - June 2025): Speech recognition for low resource languages. Created a speech recognition dataset and open sourced it.",
   },
   {

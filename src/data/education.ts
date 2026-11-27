@@ -15,7 +15,7 @@ export const educationData: Education[] = [
     institution: "Tsinghua University",
     degree: "PhD in Computer Science",
     advisor:
-      "Prof. Thomas Fang Zheng (Tsinghua University) & Cheng Feng (Siemens Company)",
+      "Prof. Thomas Fang Zheng (Tsinghua University) & Dr. Cheng Feng (Siemens Company)",
   },
   {
     year: "2023—2025",
